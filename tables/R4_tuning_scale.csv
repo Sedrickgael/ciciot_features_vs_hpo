@@ -1,0 +1,13 @@
+version,model,tuning,mean,std
+A1,lgbm,H0 defaults,0.8822,0.0049
+A1,lgbm,H1 (subsample),0.8794,0.0231
+A1,lgbm,H2 (subsample),0.8931,0.0053
+A1,lgbm,H2 full train,0.9012,0.0029
+A2,lgbm,H0 defaults,0.7339,0.0028
+A2,lgbm,H1 (subsample),0.7513,0.0089
+A2,lgbm,H2 (subsample),0.7436,0.002
+A2,lgbm,H2 full train,0.7631,0.0028
+B,lgbm,H0 defaults,0.6119,0.0025
+B,lgbm,H1 (subsample),0.6291,0.0102
+B,lgbm,H2 (subsample),0.6197,0.0131
+B,lgbm,H2 full train,0.6384,0.0015

@@ -1,0 +1,25 @@
+F,model,variant,mean,std
+F0_all,lgbm,A1,0.9155,0.0065
+F0_all,lgbm,A1 without IAT/Number/Weight,0.8485,0.0069
+F0_all,lgbm,A2,0.7673,0.0081
+F0_all,lgbm,A2 without IAT/Number/Weight,0.768,0.0106
+F0_all,lgbm,B,0.6244,0.0174
+F0_all,lgbm,B flux locaux,0.6928,0.0082
+F0_all,rf,A1,0.9052,0.0073
+F0_all,rf,A1 without IAT/Number/Weight,0.8353,0.0032
+F0_all,rf,A2,0.7622,0.0068
+F0_all,rf,A2 without IAT/Number/Weight,0.759,0.0075
+F0_all,rf,B,0.6004,0.0172
+F0_all,rf,B flux locaux,0.6778,0.0166
+F4_aligned,lgbm,A1,0.8939,0.0074
+F4_aligned,lgbm,A1 without IAT/Number/Weight,0.8086,0.0075
+F4_aligned,lgbm,A2,0.7371,0.0077
+F4_aligned,lgbm,A2 without IAT/Number/Weight,0.7316,0.0125
+F4_aligned,lgbm,B,0.5841,0.0189
+F4_aligned,lgbm,B flux locaux,0.6632,0.0105
+F4_aligned,rf,A1,0.8964,0.0089
+F4_aligned,rf,A1 without IAT/Number/Weight,0.7986,0.0073
+F4_aligned,rf,A2,0.7257,0.0055
+F4_aligned,rf,A2 without IAT/Number/Weight,0.7114,0.0083
+F4_aligned,rf,B,0.5682,0.0195
+F4_aligned,rf,B flux locaux,0.6571,0.0157

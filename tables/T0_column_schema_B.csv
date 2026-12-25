@@ -1,0 +1,85 @@
+,n_files,numeric_share_%,numeric,file_share_%,n_levels,text_kind,role
+Dst Port,48,100.0,True,100.0,3476,,feature
+Protocol,48,100.0,True,100.0,3,,feature
+Flow Duration,48,100.0,True,100.0,5340,,feature
+Total Fwd Packet,48,100.0,True,100.0,673,,feature
+Total Bwd packets,48,100.0,True,100.0,313,,feature
+Total Length of Fwd Packet,48,100.0,True,100.0,2621,,feature
+Total Length of Bwd Packet,48,100.0,True,100.0,2162,,feature
+Fwd Packet Length Max,48,100.0,True,100.0,952,,feature
+Fwd Packet Length Min,48,100.0,True,100.0,291,,feature
+Fwd Packet Length Mean,48,100.0,True,100.0,3764,,feature
+Fwd Packet Length Std,48,100.0,True,100.0,3934,,feature
+Bwd Packet Length Max,48,100.0,True,100.0,741,,feature
+Bwd Packet Length Min,48,100.0,True,100.0,245,,feature
+Bwd Packet Length Mean,48,100.0,True,100.0,3242,,feature
+Bwd Packet Length Std,48,100.0,True,100.0,3397,,feature
+Flow Bytes/s,48,100.0,True,100.0,5147,,feature
+Flow Packets/s,48,100.0,True,100.0,5341,,feature
+Flow IAT Mean,48,100.0,True,100.0,5345,,feature
+Flow IAT Std,48,100.0,True,100.0,5320,,feature
+Flow IAT Max,48,100.0,True,100.0,5252,,feature
+Flow IAT Min,48,100.0,True,100.0,5081,,feature
+Fwd IAT Total,48,100.0,True,100.0,5061,,feature
+Fwd IAT Mean,48,100.0,True,100.0,5070,,feature
+Fwd IAT Std,48,100.0,True,100.0,5146,,feature
+Fwd IAT Max,48,100.0,True,100.0,5120,,feature
+Fwd IAT Min,48,100.0,True,100.0,5135,,feature
+Bwd IAT Total,48,100.0,True,100.0,5022,,feature
+Bwd IAT Mean,48,100.0,True,100.0,5026,,feature
+Bwd IAT Std,48,100.0,True,100.0,5026,,feature
+Bwd IAT Max,48,100.0,True,100.0,5096,,feature
+Bwd IAT Min,48,100.0,True,100.0,5026,,feature
+Fwd PSH Flags,48,100.0,True,100.0,2,,feature
+Bwd PSH Flags,48,100.0,True,100.0,1,,feature
+Fwd URG Flags,48,100.0,True,100.0,1,,feature
+Bwd URG Flags,48,100.0,True,100.0,1,,feature
+Fwd Header Length,48,100.0,True,100.0,517,,feature
+Bwd Header Length,48,100.0,True,100.0,510,,feature
+Fwd Packets/s,48,100.0,True,100.0,5339,,feature
+Bwd Packets/s,48,100.0,True,100.0,5020,,feature
+Packet Length Min,48,100.0,True,100.0,168,,feature
+Packet Length Max,48,100.0,True,100.0,971,,feature
+Packet Length Mean,48,100.0,True,100.0,5059,,feature
+Packet Length Std,48,100.0,True,100.0,5040,,feature
+Packet Length Variance,48,100.0,True,100.0,5139,,feature
+FIN Flag Count,48,100.0,True,100.0,4,,feature
+SYN Flag Count,48,100.0,True,100.0,29,,feature
+RST Flag Count,48,100.0,True,100.0,3,,feature
+PSH Flag Count,48,100.0,True,100.0,158,,feature
+ACK Flag Count,48,100.0,True,100.0,279,,feature
+URG Flag Count,48,100.0,True,100.0,1,,feature
+CWR Flag Count,48,100.0,True,100.0,7,,feature
+ECE Flag Count,48,100.0,True,100.0,11,,feature
+Down/Up Ratio,48,100.0,True,100.0,37,,feature
+Average Packet Size,48,100.0,True,100.0,5020,,feature
+Fwd Segment Size Avg,48,100.0,True,100.0,3542,,feature
+Bwd Segment Size Avg,48,100.0,True,100.0,3077,,feature
+Fwd Bytes/Bulk Avg,48,100.0,True,100.0,1,,feature
+Fwd Packet/Bulk Avg,48,100.0,True,100.0,1,,feature
+Fwd Bulk Rate Avg,48,100.0,True,100.0,1,,feature
+Bwd Bytes/Bulk Avg,48,100.0,True,100.0,2303,,feature
+Bwd Packet/Bulk Avg,48,100.0,True,100.0,163,,feature
+Bwd Bulk Rate Avg,48,100.0,True,100.0,3528,,feature
+Subflow Fwd Packets,48,100.0,True,100.0,444,,feature
+Subflow Fwd Bytes,48,100.0,True,100.0,1484,,feature
+Subflow Bwd Packets,48,100.0,True,100.0,155,,feature
+Subflow Bwd Bytes,48,100.0,True,100.0,1308,,feature
+FWD Init Win Bytes,48,100.0,True,100.0,1045,,feature
+Bwd Init Win Bytes,48,100.0,True,100.0,1082,,feature
+Fwd Act Data Pkts,48,100.0,True,100.0,172,,feature
+Fwd Seg Size Min,48,100.0,True,100.0,11,,feature
+Active Mean,48,100.0,True,100.0,5086,,feature
+Active Std,48,100.0,True,100.0,4926,,feature
+Active Max,48,100.0,True,100.0,5052,,feature
+Active Min,48,100.0,True,100.0,5042,,feature
+Idle Mean,48,100.0,True,100.0,5067,,feature
+Idle Std,48,100.0,True,100.0,5112,,feature
+Idle Max,48,100.0,True,100.0,5063,,feature
+Idle Min,48,100.0,True,100.0,5255,,feature
+Flow ID,48,0.0,False,100.0,5222,ip,identifier
+Src IP,48,0.0,False,100.0,848,ip,identifier
+Dst IP,48,0.0,False,100.0,1663,ip,identifier
+Timestamp,48,0.0,False,100.0,5140,date,identifier
+Src Port,48,100.0,True,100.0,5188,,identifier (numeric)
+Label,48,0.0,False,100.0,1,text,text (excluded)

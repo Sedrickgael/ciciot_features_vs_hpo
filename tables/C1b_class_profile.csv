@@ -1,0 +1,7 @@
+,A1,A2,B
+n_rows,1620230,5786855,9113084
+classes_present,8,8,8
+ratio_desequilibre (max/min),767.3,283.1,1814.6
+normalised_entropy (1 = balanced),0.577,0.702,0.45
+majority_class,DDoS (49.8 %),DDoS (50.6 %),DoS (72.1 %)
+minority_class,Web (0.06 %),Web (0.18 %),BruteForce (0.04 %)

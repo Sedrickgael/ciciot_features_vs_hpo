@@ -1,0 +1,6 @@
+version,feature,n_attacks,median_min,median_max,rows_above_1e6_pct,attacks_in_cluster,attacks_distinct_range,dominant_values,dominant_share_median
+A1,IAT,16,0.05333578586578365,83681546.88903256,94.67758241975373,9.0,5.0,,
+A1,Number,16,5.5,9.5,0.0,,,"5.5, 9.5",0.9904948164352292
+A1,Weight,16,38.5,141.55,0.0,,,"38.5, 141.55",0.9903997051550314
+A2,IAT,16,2.8519630432128907e-05,0.0246748208999633,0.0,0.0,0.0,,
+A2,Number,16,10.0,100.0,0.0,,,"10, 100",0.9993045974882215

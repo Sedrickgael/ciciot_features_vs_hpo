@@ -1,0 +1,26 @@
+# Environnement conda pour l'étude CICIoT2023 vs CIC IoT-DIAD 2024
+# Versions épinglées = celles avec lesquelles le notebook a été exécuté de bout en bout sans erreur.
+# Création :   conda env create -f environment.yml
+# Activation : conda activate ciciot-fh
+# Noyau Jupyter : python -m ipykernel install --user --name ciciot-fh --display-name "Python (ciciot-fh)"
+# Figer l'environnement réel ensuite : conda env export --no-builds > environment.lock.yml
+name: ciciot-fh
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - numpy=2.5.3
+  - pandas=3.0.5
+  - pyarrow>=14          # sert seulement au cache parquet : la version n'influe pas sur les résultats
+  - scipy=1.18.1
+  - scikit-learn=1.9.1
+  - imbalanced-learn=0.14.2
+  - lightgbm=4.7.0
+  - optuna=5.0.0
+  - statsmodels=0.15.0
+  - matplotlib=3.11.2
+  - joblib=1.6.0
+  - tqdm
+  - jupyterlab
+  - ipykernel
+  - ipywidgets          # évite l'avertissement tqdm « IProgress not found » au démarrage

@@ -1,0 +1,40 @@
+,n_files,numeric_share_%,numeric,file_share_%,n_levels,text_kind,role
+Header_Length,309,100.0,True,100.0,1131,,feature
+Protocol Type,309,100.0,True,100.0,5,,feature
+Time_To_Live,309,100.0,True,100.0,4391,,feature
+Rate,309,100.0,True,100.0,5454,,feature
+fin_flag_number,309,100.0,True,100.0,87,,feature
+syn_flag_number,309,100.0,True,100.0,138,,feature
+rst_flag_number,309,100.0,True,100.0,109,,feature
+psh_flag_number,309,100.0,True,100.0,140,,feature
+ack_flag_number,309,100.0,True,100.0,184,,feature
+ece_flag_number,309,100.0,True,100.0,9,,feature
+cwr_flag_number,309,100.0,True,100.0,8,,feature
+ack_count,309,100.0,True,100.0,101,,feature
+syn_count,309,100.0,True,100.0,101,,feature
+fin_count,309,100.0,True,100.0,70,,feature
+rst_count,309,100.0,True,100.0,101,,feature
+HTTP,309,100.0,True,100.0,115,,feature
+HTTPS,309,100.0,True,100.0,148,,feature
+DNS,309,100.0,True,100.0,81,,feature
+Telnet,309,100.0,True,100.0,4,,feature
+SMTP,309,100.0,True,100.0,4,,feature
+SSH,309,100.0,True,100.0,15,,feature
+IRC,309,100.0,True,100.0,4,,feature
+TCP,309,100.0,True,100.0,188,,feature
+UDP,309,100.0,True,100.0,189,,feature
+DHCP,309,100.0,True,100.0,25,,feature
+ARP,309,100.0,True,100.0,111,,feature
+ICMP,309,100.0,True,100.0,161,,feature
+IGMP,309,100.0,True,100.0,8,,feature
+IPv,309,100.0,True,100.0,111,,feature
+LLC,309,100.0,True,100.0,111,,feature
+Tot sum,309,100.0,True,100.0,5295,,feature
+Min,309,100.0,True,100.0,404,,feature
+Max,309,100.0,True,100.0,1373,,feature
+AVG,309,100.0,True,100.0,5261,,feature
+Std,309,100.0,True,100.0,5046,,feature
+Tot size,309,100.0,True,100.0,5261,,feature
+IAT,309,100.0,True,100.0,5469,,feature
+Number,309,100.0,True,100.0,96,,feature
+Variance,309,100.0,True,100.0,5112,,feature

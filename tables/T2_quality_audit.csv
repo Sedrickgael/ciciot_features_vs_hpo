@@ -1,0 +1,4 @@
+version,n_rows,features,exact_duplicates_%,conflicting_rows_%,inf_cells,nan_cells,zero_variance_columns,source_files
+A1,303659,46,0.0,0.0,0,0,5,20
+A2,302615,39,20.44,0.2,10,18,0,48
+B,303195,78,2.16,0.74,2796,2672,7,48

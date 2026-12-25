@@ -1,0 +1,17 @@
+attack,family,rows_per_version
+benign,Benign,3000
+ddosackfragmentation,DDoS,3000
+ddoshttpflood,DDoS,554
+ddosicmpflood,DDoS,1226
+ddosicmpfragmentation,DDoS,1627
+dictionarybruteforce,BruteForce,764
+dnsspoofing,Spoofing,897
+doshttpflood,DoS,1344
+dossynflood,DoS,3000
+dosudpflood,DoS,3000
+miraigreethflood,Mirai,1370
+mitmarpspoofing,Spoofing,1389
+sqlinjection,Web,523
+uploadingattack,Web,126
+vulnerabilityscan,Recon,1988
+xss,Web,262

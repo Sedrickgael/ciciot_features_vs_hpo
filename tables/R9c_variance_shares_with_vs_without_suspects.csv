@@ -1,0 +1,8 @@
+term,term_label,share_pct_all_features,CI_low_pct_all_features,CI_high_pct_all_features,share_pct_without_suspects,CI_low_pct_without_suspects,CI_high_pct_without_suspects
+C(V),version,55.373,54.3,56.252,54.492,53.848,55.12
+C(M),model,36.865,36.393,37.384,34.201,33.735,34.652
+C(V):C(M),version × model,4.546,4.405,4.696,6.64,6.371,6.928
+C(F),features,1.715,1.555,1.988,2.479,2.223,2.751
+Residual,residual,0.772,0.55,0.949,1.231,0.71,1.571
+C(V):C(F),version × features,0.499,0.399,0.635,0.754,0.601,0.963
+C(F):C(M),features × model,0.23,0.203,0.307,0.204,0.191,0.316

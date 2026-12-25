@@ -1,0 +1,25 @@
+features,model,pair,gap_pts,CI_low,CI_high
+all features,rf,A1-A2,15.858,15.376,16.372
+all features,rf,A1-B,28.082,27.635,28.498
+all features,rf,A2-B,12.225,11.733,12.672
+all features,lgbm,A1-A2,15.202,14.806,15.549
+all features,lgbm,A1-B,27.536,27.119,27.921
+all features,lgbm,A2-B,12.334,12.068,12.592
+all features,logreg,A1-A2,5.458,5.049,5.877
+all features,logreg,A1-B,30.449,30.053,30.873
+all features,logreg,A2-B,24.991,24.709,25.29
+all features,mlp,A1-A2,9.805,9.267,10.322
+all features,mlp,A1-B,26.682,25.997,27.361
+all features,mlp,A2-B,16.877,16.222,17.552
+without suspects,rf,A1-A2,5.119,4.629,5.685
+without suspects,rf,A1-B,17.054,16.71,17.421
+without suspects,rf,A2-B,11.935,11.36,12.475
+without suspects,lgbm,A1-A2,6.038,4.353,7.637
+without suspects,lgbm,A1-B,18.253,16.589,19.865
+without suspects,lgbm,A2-B,12.215,11.921,12.507
+without suspects,logreg,A1-A2,5.53,5.12,5.921
+without suspects,logreg,A1-B,30.352,29.958,30.739
+without suspects,logreg,A2-B,24.822,24.532,25.135
+without suspects,mlp,A1-A2,9.72,8.966,10.453
+without suspects,mlp,A1-B,26.224,25.348,27.091
+without suspects,mlp,A2-B,16.503,15.872,17.217

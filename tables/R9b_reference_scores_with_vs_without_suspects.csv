@@ -1,0 +1,25 @@
+features,model,version,mean,std
+all features,lgbm,A1,0.8852,0.0043
+all features,lgbm,A2,0.7332,0.0019
+all features,lgbm,B,0.6098,0.0028
+all features,logreg,A1,0.6691,0.0045
+all features,logreg,A2,0.6145,0.0027
+all features,logreg,B,0.3646,0.0026
+all features,mlp,A1,0.7844,0.005
+all features,mlp,A2,0.6864,0.0046
+all features,mlp,B,0.5176,0.0072
+all features,rf,A1,0.9055,0.0041
+all features,rf,A2,0.7469,0.0047
+all features,rf,B,0.6246,0.0037
+without suspects,lgbm,A1,0.7923,0.0217
+without suspects,lgbm,A2,0.732,0.0025
+without suspects,lgbm,B,0.6098,0.0028
+without suspects,logreg,A1,0.6681,0.0043
+without suspects,logreg,A2,0.6128,0.0029
+without suspects,logreg,B,0.3646,0.0026
+without suspects,mlp,A1,0.7799,0.0085
+without suspects,mlp,A2,0.6827,0.0044
+without suspects,mlp,B,0.5176,0.0072
+without suspects,rf,A1,0.7952,0.0027
+without suspects,rf,A2,0.744,0.0061
+without suspects,rf,B,0.6246,0.0037

@@ -1,0 +1,9 @@
+,A1,A2,B
+Benign,True,True,True
+DDoS,True,True,True
+DoS,True,True,True
+Mirai,True,True,True
+Recon,True,True,True
+Spoofing,True,True,True
+BruteForce,True,True,True
+Web,True,True,True
